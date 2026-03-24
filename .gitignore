@@ -1,0 +1,7 @@
+/build
+/target
+/tests/failed_txs
+node_modules/
+sdk/dist/
+.DS_Store
+*.env
