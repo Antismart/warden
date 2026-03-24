@@ -1,0 +1,20 @@
+{
+  "name": "warden-sdk",
+  "version": "0.1.0",
+  "description": "Delegated spending agent SDK for CKB",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@ckb-ccc/core": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
